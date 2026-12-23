@@ -2,6 +2,13 @@
 
 Playwright (Java) ve TestNG ile yazılmış, birden çok tarayıcıda çalışabilen küçük bir **UI test otomasyon çatısı**. Örnek senaryo [saucedemo.com](https://www.saucedemo.com/) üzerinde giriş yapıp sepete ürün ekler.
 
+## Projenin amacı
+
+- **Öğrenme:** Playwright (Java) ile modern UI test otomasyonunu öğrenmek ve pekiştirmek.
+- **Yeniden kullanılabilir çatı:** Tarayıcı seçimi, yapılandırma ve trace kaydını test senaryolarından ayırarak yeni senaryoların kısa sürede eklenebildiği bir temel kurmak.
+- **Çapraz tarayıcı doğrulama:** Aynı senaryoyu Chrome, Edge, Firefox ve WebKit'te tek ayar değişikliğiyle çalıştırabilmek.
+- **Hata analizi:** Başarısız testlerde trace kaydıyla "ne oldu?" sorusuna hızlı cevap bulmak.
+
 ## Teknoloji
 
 Java 17 · Maven · Playwright 1.58 · TestNG 7.12
